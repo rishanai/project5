@@ -1,0 +1,115 @@
+.nav1{
+    background-color: #ffffff;
+}
+.section2{
+     background-image: url(girl2.jpg);
+     background-size: cover;
+     padding: 100px 0;
+}
+.disply{
+    color: rgb(99, 224, 99);
+         font-size: 70px;
+         font-weight: bold;
+}
+.disply-2{
+        font-size: 70px;
+        font-weight: bold;
+         color: #ffffff;
+}
+.inbox1{
+    text-align: center;
+}
+.para{
+    color: #ffffff;
+    font-size: 20px;
+}
+.inbox2{
+    text-align: center;
+    margin-top: 10px;
+}
+.section3{
+    background-color: rgb(233, 213, 213);
+    padding: 30px 0;
+}
+.para1{
+    color: aqua;
+}
+.section4{
+    background-color: white;
+}
+.sec5{
+    background-color: rgb(233, 213, 213);
+    padding: 40px 0;
+}
+.inbox44{
+    margin-top: -70PX;
+}
+.inbox4{
+    font-weight: bold;
+}
+.inbox5{
+    text-align: center;
+    padding-top: 60px;
+}
+.sec6{
+    background-color: white;
+}
+.section7{
+    background-color: rgb(44, 134, 146);
+    padding: 50px 0;
+
+}
+.inbox6{
+    text-align: center;
+    margin-top: 70px;
+    
+    
+}
+.btns1{
+    background-color: rgb(44, 134, 146);
+    border: 1px solid black;
+}
+.section8{
+    background-color: white;
+    padding: 50PX 0;
+}
+.inbox7{
+    text-align: center;
+}
+.sec1{
+    width: 250px;
+}
+.section9{
+    background-color: black;
+    color: white;
+    text-align: center;
+    height: 250px;
+    padding: 50px 0;
+    
+}
+
+
+.sec2{
+    width: 200px ;
+}
+
+.section10{
+    background-color: black;
+    color: white;
+    text-align: center;
+
+}
+.up{
+    color: rgb(3, 194, 241);
+}
+.leaf{
+    margin-left: 45%;
+    margin-top: -150px;
+}
+
+@media(max-width:992px){
+    .inbox{
+       text-align: center;
+    }
+}
+
